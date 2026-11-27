@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPFxC TV Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@300;500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<style>
+/* Layout: one readable column, like a printed TV guide page — a channel-strip header, then numbered-free plain sections. */
+:root {
+  --bg: #f6f7fa;
+  --surface: #ffffff;
+  --fg: #1b2030;
+  --muted: #5a6276;
+  --rule: #d9dde7;
+  --accent: #1f4fd1;
+  --flag-bg: #fff1c7;
+  --flag-fg: #6b4a00;
+  --display: "Mukta", "Avenir Next", "Segoe UI", sans-serif;
+  --body: "Source Serif 4", Georgia, "Times New Roman", serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0f1320; --surface: #161b2b; --fg: #e6e9f2; --muted: #a2aac0; --rule: #2a3147;
+  --accent: #8fb0ff; --flag-bg: #3a2f0c; --flag-fg: #ffd978; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0f1320; --surface: #161b2b; --fg: #e6e9f2; --muted: #a2aac0; --rule: #2a3147;
+  --accent: #8fb0ff; --flag-bg: #3a2f0c; --flag-fg: #ffd978; color-scheme: dark }
+
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 1.05rem; line-height: 1.65; }
+.wrap { max-width: 44rem; margin: 0 auto; padding-block: 3rem 4rem;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header { display: grid; gap: .35rem; padding-bottom: 1.5rem; border-bottom: 3px solid var(--accent); margin-bottom: 2rem; }
+.eyebrow { font-family: var(--display); font-weight: 500; text-transform: uppercase; letter-spacing: .12em; font-size: .78rem; color: var(--muted); }
+h1 { font-family: var(--display); font-weight: 700; font-size: clamp(2rem, 5vw, 2.7rem); line-height: 1.1; margin: 0; text-wrap: balance; }
+.meta { font-family: var(--display); font-weight: 300; color: var(--muted); font-size: .95rem; }
+h2 { font-family: var(--display); font-weight: 500; font-size: 1.35rem; line-height: 1.25; margin: 2.2rem 0 .4rem; text-wrap: balance; }
+p, li { max-width: 65ch; }
+ul { padding-left: 1.2rem; }
+li + li { margin-top: .35rem; }
+.summary { background: var(--surface); border: 1px solid var(--rule); border-radius: 6px; padding: 1.1rem 1.3rem; }
+.summary p { margin: 0; }
+a { color: var(--accent); }
+.placeholder { background: var(--flag-bg); color: var(--flag-fg); font-family: var(--display); font-weight: 500; padding: .05rem .4rem; border-radius: 3px; }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+<header>
+  <span class="eyebrow">SPFxC TV · Apple TV, iPhone, iPad and Mac</span>
+  <h1>Privacy Policy</h1>
+  <span class="meta">Published by Sam Preston · Effective 25 November 2026</span>
+</header>
+
+<div class="summary">
+  <p>SPFxC TV doesn't collect your personal data. It has no accounts of its own, no analytics, no advertising and no tracking. Your settings stay on your devices. If you turn on iCloud sync, they also go to your own private iCloud storage. The app connects only to the media servers, playlists and guides you add, plus Plex's sign-in service if you use Plex.</p>
+</div>
+
+<h2>Who we are</h2>
+<p>SPFxC TV is made and published by Sam Preston, an independent developer. In this policy, "we" and "us" mean Sam Preston. Contact details are at the end of this page.</p>
+
+<h2>What we collect</h2>
+<p>Nothing. We don't run servers that receive data from the app. We can't see what you watch, which channels you add, or how you use the app. The app contains no analytics, crash-reporting, advertising or tracking code. It doesn't use your device's advertising identifier.</p>
+<p>If you share crash reports or usage data with developers in your Apple device settings, Apple may pass anonymous diagnostics to us. Apple's own privacy policy covers that sharing, and you can turn it off at any time.</p>
+
+<h2>What stays on your device</h2>
+<ul>
+  <li><strong>Sources.</strong> Your media server addresses, playlist and guide links, and server sign-in tokens are kept in your device's secure Keychain.</li>
+  <li><strong>Settings and lineup.</strong> Your theme, playback options, favourites, hidden channels, channel lineup, custom logos and last-watched channel are kept on the device. This makes them available to the app and its Top Shelf extension.</li>
+  <li><strong>Passwords.</strong> When you sign in to Jellyfin or Emby, the app sends your password only to that server to get a sign-in token. The password itself isn't saved.</li>
+</ul>
+
+<h2>Optional iCloud sync</h2>
+<p>iCloud sync is off until you turn it on in Settings. When it's on, the app saves a copy of the items above to the private iCloud database of your own Apple Account, so your other devices can use them. That copy includes source addresses and sign-in tokens. Only your Apple Account can read this database; we can't. Apple stores it under its own privacy policy. To remove the copy, turn off sync and delete the app's data in your device's iCloud storage settings.</p>
+
+<h2>Services the app connects to</h2>
+<ul>
+  <li><strong>Your own sources.</strong> The app connects to the Jellyfin, Emby or Plex servers, M3U playlists and XMLTV guides you add. It does this to list and play your content and to load guide data and channel logos. Those servers and providers are run by you or by third parties you choose. Their own policies apply to what they log.</li>
+  <li><strong>Plex.</strong> If you sign in with Plex, the app uses plex.tv to link your account, and clients.plex.tv to find your servers. Plex's privacy policy applies to those requests.</li>
+  <li><strong>Apple.</strong> Apple handles purchases and subscriptions through the App Store. We never receive your payment details. Apple tells the app only whether your purchase is active.</li>
+</ul>
+
+<h2>Uploading a logo from your phone</h2>
+<p>To set a custom channel logo, you can open a short-lived upload page on your local network. This page runs on your Apple TV itself. The image goes straight from your phone or computer to the Apple TV, and nothing passes through the internet. The page closes when you leave the upload screen.</p>
+
+<h2>Local network access</h2>
+<p>The app asks for local network permission so it can find and play media servers on your home network. It doesn't scan for or contact other devices.</p>
+
+<h2>Children</h2>
+<p>The app doesn't knowingly collect information from anyone, including children under 13. What can be watched depends on the sources you add.</p>
+
+<h2>Deleting your data</h2>
+<ul>
+  <li>Remove a source in Settings to delete its address and sign-in token from the device.</li>
+  <li>Use Settings → About → Reset appearance &amp; playback settings to restore the defaults.</li>
+  <li>Delete the app to remove everything it stored on that device.</li>
+  <li>Manage or delete the iCloud copy in your device's iCloud storage settings.</li>
+</ul>
+
+<h2>Changes to this policy</h2>
+<p>If the app's handling of data changes, we'll update this page and its effective date before the new version of the app is released.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: <a href="mailto:SPFxCTV@iCloud.com">SPFxCTV@iCloud.com</a></p>
+
+<footer>SPFxC TV is not affiliated with Jellyfin, Emby, Plex, VideoLAN or Apple.</footer>
+</div>
+</body>
+</html>
